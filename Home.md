@@ -5,7 +5,7 @@
 
 *Passo 2: Dentro do body do html criamos um titulo <h1> Exibir Ola mundo</h1>
 
-*Passo 3: depois criamos um botao: <button type=" button" onclick="ola()">Exibir ola mundo</button>
+*Passo 3: depois criamos um botao: <button type=" button" onclick="ola()"></button>
 
 *Passo 4: Criamos um paragrafo  <p id="demi"></p>
 
