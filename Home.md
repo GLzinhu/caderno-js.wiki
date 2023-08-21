@@ -13,4 +13,4 @@
 
 *Passo 6: criamso um link para linkar o javascript no html: <script src="script.js"></script>
 
-*Passo 7: no java script criamos uma funçao: function ola(){ document.getElementById('demi').innerHTML = 'Olá Mundo'; } 
+*Passo 7: no java script criamos uma funçao: `function ola(){` `document.getElementById('demi').innerHTML = 'Olá Mundo';` `}`
